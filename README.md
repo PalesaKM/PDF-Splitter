@@ -31,7 +31,10 @@ Example:
 becomes:
 
 1234567890.pdf
+
+
 Download cleaned PDFs as ZIP
+
 🛠️ Technologies Used
 Python
 Streamlit
